@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MediBook - Welcome back</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="panel-left">
+    <div class="brand">
+      <span class="brand-mark">MB</span>
+      MediBook
+    </div>
+
+    <div class="hero">
+      <h1>Your queue <br>number is <br>waiting.</h1>
+      <p>Log in to see today's appointments, your place <br>in line, and how long until you're seen.</p>
+    </div>
+
+    <div class="queue-card">
+      <div class="dot left"></div>
+      <div class="dot right"></div>
+      <div class="row-top">
+        <div class="clinic">MEDIBOOK·DENTISTRY</div>
+        <div class="badge">Normal</div>
+      </div>
+      <div class="queue-label">Your queue number</div>
+      <div class="queue-number">027</div>
+      <div class="queue-footer">
+        <span>ESTIMATED WAIT</span>
+        <span>DATE</span>
+        <span>STATUS</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel-right">
+    <div class="form-wrap">
+      <h2>Welcome back</h2>
+      <p class="subtitle">Log in to manage your appointments</p>
+
+      <div class="tabs">
+        <div class="tab active">Patient</div>
+        <div class="tab">Doctor</div>
+      </div>
+
+      <form onsubmit="return false;">
+        <div class="field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" placeholder="you@example.com">
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="input-wrap">
+            <input type="password" id="password" value="password" placeholder="Password">
+            <span class="show-link" onclick="togglePassword()">Show</span>
+          </div>
+        </div>
+
+        <div class="row-between">
+          <label class="remember">
+            <input type="checkbox">
+            Remember me
+          </label>
+          <a href="#" class="forgot">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn-login">Log in as patient</button>
+
+        <div class="register-line">
+          Don't have an account? <a href="#">Register</a>
+        </div>
+      </form>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
